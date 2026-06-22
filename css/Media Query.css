@@ -1,0 +1,146 @@
+@media (max-width: 1024px) {
+  .carousel-control-prev {
+    left: 10%;
+    width: 10%;
+  }
+  .carousel-control-next {
+    left: 20%;
+  }
+  .carousel-inner .carousel-item .row .card-3 {
+    display: none;
+  }
+}
+@media (max-width: 1180px) {
+  .contact .left-side form {
+    height: fit-content;
+  }
+  .contact .right-side .item i {
+    line-height: 2;
+  }
+  .contact .right-side .icons i {
+    line-height: 2.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+@media (max-width: 991px) {
+  .nav-item {
+    margin-top: 20px;
+  }
+  .nav-link[aria-current="page"] {
+    color: #cbfe1c;
+  }
+  .navbar-nav {
+    margin-bottom: 20px;
+    border-bottom: 1px solid gray;
+  }
+
+  nav {
+    position: relative;
+  }
+  nav ul::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 65px;
+    width: 100%;
+    height: 1px;
+    background-color: gray;
+  }
+
+  form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 130px;
+    justify-content: space-between;
+  }
+  .align-items-center {
+    align-items: flex-start !important;
+  }
+  form[class="d-flex"] button {
+    width: 100%;
+    margin-top: 50px;
+  }
+  form i {
+    position: relative;
+    margin-top: 20px;
+  }
+  form i.fa-bell::after {
+    content: "Notification";
+    position: absolute;
+    left: 40px;
+    font-family: "chakra";
+    font-size: 15px;
+  }
+  form i.fa-message::after {
+    content: "Message";
+    position: absolute;
+    left: 40px;
+    font-family: "chakra";
+    font-size: 15px;
+  }
+  .hero-section .container {
+    width: 90%;
+    margin-top: 90px !important;
+    margin: auto;
+    text-align: center;
+  }
+  .hero-section .container h1 {
+    font-size: 30px !important;
+  }
+  .hero-section .container .btn-outline-primary {
+    margin-top: 10px;
+  }
+  .hero-section .container .btn {
+    width: 100%;
+  }
+  .hero-section .container .rit {
+    margin-bottom: 30px;
+  }
+  .prev-next .btn-outline-primary {
+    margin-top: 50px;
+    width: 100%;
+  }
+  .carousel-control-next {
+    left: 55% !important;
+  }
+  .carousel-control-prev {
+    left: 40%;
+    width: 10%;
+  }
+  .carousel-control-next,
+  .carousel-control-prev {
+    bottom: 90px !important;
+  }
+  .interactive .row::before {
+    content: "";
+    position: absolute;
+    bottom: -40px;
+    left: 10%;
+    width: 300px;
+    height: 3px;
+    box-shadow:
+      0 0 10px #cbfe1c,
+      0 0 20px #cbfe1c;
+    background: linear-gradient(to right, transparent, #cbfe1c, transparent);
+  }
+  .contact .left-side {
+    margin-top: 20px;
+  }
+  footer .col-lg-3 {
+    margin-top: 20px;
+  }
+  form .mb-3 {
+    flex-direction: column;
+  }
+
+  form .form-check {
+    align-items: center;
+  }
+  footer .end {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,694 @@
+/* general style */
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "chakra", sans-serif;
+  margin: 0;
+}
+body::selection {
+  background-color: #cbfe1c;
+  color: #0b0e13;
+}
+img {
+  width: 100%;
+}
+ul {
+  list-style: none;
+}
+a,
+span {
+  display: inline-block;
+}
+a {
+  text-decoration: none;
+}
+button {
+  cursor: pointer;
+}
+@font-face {
+  font-family: days;
+  src: url(../fonts/DaysOne-Regular.ttf);
+}
+@font-face {
+  font-family: chakra;
+  src: url(../fonts/ChakraPetch-Regular.ttf);
+  font-weight: 500;
+}
+@font-face {
+  font-family: chakra-bold;
+  src: url(../fonts/ChakraPetch-Bold.ttf);
+  font-weight: 700;
+}
+/* navbar style */
+.btn-outline-success {
+  background-color: #cbfe1c;
+}
+nav ul li a:focus {
+  color: #cbfe1c;
+}
+.navbar {
+  background-color: #0b0e13;
+  border-bottom: 0.5px solid rgb(63, 63, 63);
+}
+.nav-link {
+  color: white;
+}
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show,
+.navbar-brand {
+  color: #cbfe1c;
+}
+.btn {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 24px;
+  background-color: #cbfe1c;
+  border: none;
+}
+.btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  transition: 0.5s;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5));
+}
+.btn:hover::before {
+  left: 150%;
+}
+
+form .btn-outline-success {
+  --bs-btn-color: black;
+}
+form .btn-outline-success:hover {
+  background-color: #a9d128;
+  color: black;
+}
+.nav-link:hover {
+  color: #cbfe1c;
+}
+.fa-bell:hover,
+.fa-message:hover {
+  color: #cbfe1c;
+  cursor: pointer;
+}
+.fa-bell,
+.fa-message {
+  color: white;
+}
+
+.navbar-brand,
+.footer .navbar-brand {
+  --bs-navbar-active-color: #cbfe1c;
+}
+.navbar-brand:hover {
+  --bs-navbar-brand-hover-color: #cbfe1c;
+}
+.navbar {
+  --bs-navbar-toggler-focus-width: 0;
+}
+.hero-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.8)), url(../images/hero-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  z-index: 1;
+}
+.hero-section .container {
+  height: fit-content;
+  margin-top: 70px;
+}
+
+.row .col-xl-6 .lft h1 {
+  font-family: "days";
+  font-size: 60px;
+  color: white;
+  font-weight: 900;
+}
+.row .col-xl-6 .lft h1 span {
+  color: #cbfe1c;
+}
+.hero-section .row {
+  z-index: 3;
+}
+.btn-primary {
+  background-color: #cbfe1c;
+  border: 2px solid #cbfe1c;
+  color: black;
+}
+.btn-outline-primary {
+  border: 2px solid #cbfe1c;
+  color: #cbfe1c;
+}
+.rit {
+  position: relative;
+  height: 400px;
+}
+.rit::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  background: linear-gradient(to right, #cbfe1c, green);
+  z-index: -1;
+}
+.rit .activ {
+  width: 150px;
+  height: 90px;
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  background-color: #0b0e13;
+  border: 1px solid gray;
+  padding: 0 20px;
+}
+.rit .activ .content p {
+  font-size: 12px;
+  color: rgb(174, 174, 174);
+}
+.hero-section .btn:hover {
+  background-color: #a9d128;
+  color: black;
+  border-color: #cbfe1c;
+}
+.hero-section .lft .btn-outline-primary {
+  background-color: transparent;
+}
+.hero-section .lft .btn-outline-primary:hover {
+  background-color: #cbfe1c;
+}
+/* slider sectio */
+.games .container .fs-5,
+.interactive .container .fs-5,
+.filter .container .fs-5,
+.contact .container .fs-5 {
+  color: #cbfe1c;
+  position: relative;
+}
+.games .container .slider-title::after,
+.interactive .container .slider-title::after,
+.filter .container .slider-title::after,
+.contact .container .slider-title::after {
+  content: "";
+  width: 70px;
+  height: 2px;
+  position: absolute;
+  top: 50%;
+  right: -80px;
+  transform: translateY(-50%);
+  background-color: #cbfe1c;
+  background: linear-gradient(to right, #cbfe1c, transparent);
+}
+.games .container .slider-title::before,
+.interactive .container .slider-title::before,
+.filter .container .slider-title::before,
+.contact .container .slider-title::before {
+  content: "";
+  width: 70px;
+  height: 2px;
+  position: absolute;
+  top: 50%;
+  left: -80px;
+  transform: translateY(-50%);
+  background-color: #cbfe1c;
+  background: linear-gradient(to left, #cbfe1c, transparent);
+}
+.games h2,
+.interactive h2,
+.filter h2,
+.contact h2 {
+  font-family: "days";
+  font-size: 50px;
+}
+/* slider */
+
+.carousel {
+  padding-bottom: 40px;
+}
+.carousel-indicators {
+  position: static;
+  margin-top: 15px;
+  justify-content: center;
+}
+.carousel-inner .carousel-item .row .col-lg-4 {
+  border-radius: 20px;
+  overflow: hidden;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.carousel-inner .carousel-item .row .col-lg-4 .game-card {
+  position: relative;
+}
+
+.carousel-inner .carousel-item .row .col-lg-4 img {
+  border-radius: 20px;
+  transition: 0.5s;
+}
+
+.games .overlay .content-top span {
+  background-color: #566426;
+  border-radius: 10px;
+  font-size: 10px;
+}
+.games .overlay {
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(203, 254, 28, 0.9),
+    rgba(203, 254, 28, 0.1)
+  );
+  opacity: 0;
+  border-radius: 20px;
+  transition: 0.4s;
+  position: absolute;
+  padding: 20px;
+}
+.games .overlay .content-top {
+  transform: translateY(-40px);
+  transition: 0.4s;
+}
+.games .overlay .content-bottom {
+  transform: translateY(40px);
+  transition: 0.4s;
+}
+.col-lg-4:hover .content-top,
+.col-lg-4:hover .content-bottom {
+  transform: translateY(0);
+}
+.games .carousel-inner .carousel-item .row .col-lg-4:hover img {
+  border: 4px solid rgb(203, 254, 28);
+  cursor: pointer;
+  transform: scale(1.02);
+}
+.carousel-inner .carousel-item .row .col-lg-4:hover .overlay {
+  opacity: 1;
+  cursor: pointer;
+  transform: scale(1.02);
+}
+.carousel-control-next,
+.carousel-control-prev {
+  top: 40%;
+}
+.carousel-control-prev {
+  left: 25%;
+  width: 10%;
+}
+
+.carousel-control-next {
+  left: 30%;
+}
+.prev-next {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.prev-next button span {
+  border: 2px solid gray;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.prev-next button:hover span {
+  border: 2px solid #cbfe1c;
+}
+.prev-next button:hover i {
+  color: #cbfe1c;
+}
+.prev-next .btn-outline-primary {
+  background-color: transparent;
+}
+.prev-next .btn:hover {
+  background-color: #a9d128;
+  color: black;
+  border-color: #cbfe1c;
+}
+/* interactive section */
+.interactive p {
+  font-size: 50px;
+}
+.interactive p span {
+  color: #cbfe1c;
+}
+.interactive .row .card {
+  background-color: #1a1a1a;
+  border-radius: 20px;
+  border: 2px solid gray;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+  min-height: 260px;
+  width: 100%;
+  flex: 1;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.interactive .row .card span {
+  padding: 30px 10px;
+  border-radius: 20px;
+  background-color: #1e2939;
+  transition: 0.3s;
+}
+.interactive .row .card p {
+  font-family: "days";
+  font-size: 17px;
+}
+.interactive .row .card:hover {
+  border: 2px solid #cbfe1c;
+}
+.interactive .row .card:hover span {
+  background-color: #cbfe1c;
+}
+.interactive .row .card:hover span i {
+  color: #1a1a1a !important;
+}
+.interactive .card span i {
+  color: #cbfe1c;
+}
+.interactive .row .card::after {
+  content: "";
+  position: absolute;
+  top: -30px;
+  left: -30px;
+  width: 20px;
+  height: 20px;
+  background-color: #cbfe1c;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  transition: 0.3s;
+}
+.interactive .row .card::before {
+  content: "";
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  width: 20px;
+  height: 20px;
+  background-color: #cbfe1c;
+  clip-path: polygon(100% 100%, 0 100%, 100% 0);
+  transition: 0.3s;
+}
+.interactive .row .card:hover::after {
+  top: 20px;
+  left: 20px;
+}
+
+.interactive .row .card:hover::before {
+  bottom: 20px;
+  right: 20px;
+}
+.interactive .container .row .card-img {
+  padding: 0;
+  border: none;
+}
+.interactive .container .row .card-img:hover::after,
+.interactive .container .row .card-img:hover::before {
+  display: none;
+}
+.interactive .row > div {
+  display: flex;
+}
+.interactive .row {
+  position: relative;
+  align-items: stretch;
+}
+.interactive .row::before {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  left: 30%;
+  width: 500px;
+  height: 3px;
+  box-shadow:
+    0 0 10px #cbfe1c,
+    0 0 20px #cbfe1c;
+  background: linear-gradient(to right, transparent, #cbfe1c, transparent);
+}
+/* animation section */
+
+.animation {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(203, 254, 28, 1) 0%,
+    rgba(203, 254, 28, 0.7) 20%,
+    rgba(203, 254, 28, 0.3) 40%,
+    rgba(203, 254, 28, 0) 70%
+  );
+  padding-top: 30px;
+  padding-bottom: 30px;
+  margin: 0;
+}
+.animation .slider .wraper {
+  width: 80px;
+  height: 70px;
+  flex: 0 0 auto;
+}
+.animation .slider .wraper img {
+  border-radius: 20px;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.animation .slider .track-left {
+  animation: moveleft 20s linear infinite;
+}
+.animation .slider .track-right {
+  padding-top: 20px;
+  margin-top: 10px;
+  animation: moveright 20s linear infinite;
+}
+.animation .slider {
+  overflow: hidden;
+  width: 100%;
+  margin: 20px 0;
+}
+.track {
+  display: flex;
+  gap: 10px;
+}
+@keyframes moveleft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes moveright {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+/* filter section */
+.filter .container .filter-title p,
+.contact .container .contact-title p {
+  color: gray;
+  font-size: 20px;
+}
+.filter .row .item img {
+  border-radius: 20px;
+}
+.filter .row .item {
+  position: relative;
+  overflow: hidden;
+}
+.filter .row .item .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  transition: 0.5s;
+}
+.filter .row .item:hover .overlay {
+  transform: translateY(-100%);
+}
+.filter .row .content {
+  position: absolute;
+  bottom: 5px;
+}
+
+.filter .row .content .content-left {
+  text-align: left;
+  padding: 5px;
+}
+.filter .row .content .content-left h3 {
+  font-family: "days";
+}
+.filter .row .content .content-left p {
+  color: #cbfe1c;
+  font-size: 14px;
+}
+.filter .row .content .content-left span {
+  font-size: 12px;
+}
+.filter .row .content .content-right {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+.filter .row .content .content-right p {
+  color: #cbfe1c;
+  font-weight: 600;
+}
+/* contact section */
+.contact {
+  background-color: #101725;
+}
+.contact .right-side .item {
+  width: 100%;
+  border-radius: 20px;
+  background-color: #1e2939;
+  padding: 40px 20px;
+}
+.contact .container .contact-title {
+  text-align: center;
+}
+.contact .right-side span {
+  width: 60px;
+  height: 60px;
+  background-color: #cbfe1c;
+}
+.contact .right-side .content h4 {
+  font-family: "days";
+  color: white;
+}
+.contact .right-side .content p {
+  color: gray;
+  margin: 0;
+}
+
+.contact .right-side .content {
+  text-align: left;
+}
+.contact .right-side .item-2 {
+  background: linear-gradient(to right, #cbfe1c, green);
+  text-align: left;
+  border-radius: 20px;
+}
+.contact .right-side .item-2 h4 {
+  font-family: "days";
+}
+.contact .right-side .icons .wraper {
+  width: 50px;
+  height: 50px;
+}
+
+.contact .left-side {
+  background-color: #1e2939;
+  border-radius: 20px;
+  padding: 20px;
+}
+.contact .left-side h4 {
+  font-family: "days";
+  text-align: left;
+}
+.contact .left-side .form-label {
+  color: rgb(197, 196, 196);
+  font-weight: 600;
+}
+.contact .left-side .form-control {
+  text-align: left !important;
+  background-color: #364153;
+  padding: 15px 5px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  width: 95%;
+}
+.contact .left-side form input::placeholder {
+  color: gray;
+}
+.contact .left-side form .form-control:focus,
+.contact .left-side form .form-select:focus {
+  border-color: #cbfe1c !important;
+  box-shadow: none !important;
+}
+.contact .left-side .form-select {
+  background-color: #364153;
+  padding: 10px 5px;
+  border: 1px solid gray;
+  border-radius: 10px;
+}
+.contact .left-side form .form-select {
+  color: gray;
+  width: 95%;
+}
+.contact .left-side form textarea::placeholder {
+  color: gray;
+}
+.form-check .form-check-input {
+  border-radius: 0;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+.form-check .form-check-label {
+  color: gray;
+}
+.contact .btn:hover {
+  background-color: #a9d128;
+  color: #101725;
+  border-color: #cbfe1c;
+}
+.contact .contact-button {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid gray;
+}
+.contact .last-contact .left {
+  text-align: center;
+}
+.contact .last-content .left span {
+  color: #cbfe1c;
+  font-size: 25px;
+  font-weight: 600;
+}
+.contact .last-content .left p {
+  color: gray;
+  font-size: 14px;
+  margin: 0;
+}
+/* footer section */
+footer .container .part-1 a {
+  font-size: 20px !important;
+}
+
+footer .container .part-1 p {
+  font-size: 18px;
+  color: gray;
+}
+footer .container .part-1 i:hover {
+  color: #cbfe1c !important;
+  cursor: pointer;
+}
+footer .row h5 {
+  font-family: "days";
+}
+footer .row ul a {
+  color: gray;
+  margin-top: 10px;
+}
+footer .row ul a:hover {
+  color: #cbfe1c;
+}
+footer .row {
+  border-bottom: 1px solid gray;
+}
+footer .container .end p {
+  color: gray;
+}
+footer .container .end .end-right p:hover {
+  cursor: pointer;
+  color: #cbfe1c;
+}
